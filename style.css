@@ -1,44 +1,74 @@
-/* Body */
+/* =====================
+   Base styles
+===================== */
 body {
     font-family: Arial, sans-serif;
     font-size: 16px;
+    margin: 0;
 }
 
-/* Header */
 header {
     background-color: #003366;
+    padding: 20px;
 }
 
-/* Navigation */
-nav {
-    background-color: #005599;
-}
-
-/* Main */
-main {
-    background-color: #f2f2f2;
-    font-size: 18px;
-}
-
-/* Footer */
-footer {
-    background-color: #003366;
-}
-
-/* List items */
-li {
-    display: inline-block;
-    width: 150px;
-}
-
-/* Heading */
 h1 {
     text-align: center;
     font-family: Georgia, serif;
-    color: white;
+    color: #ffffff;
 }
 
-/* Paragraph */
+nav {
+    display: inline-block;
+    width: 80%;
+    background-color: #005599;
+    padding: 10px;
+}
+
+/* Descendent selector: image inside nav only */
+nav img {
+    width: 10%;
+}
+
+/* =====================
+   Main content
+===================== */
+main {
+    background-color: #f2f2f2;
+    font-size: 18px;
+    padding: 20px;
+}
+
 p {
     line-height: 1.6;
 }
+
+/* =====================
+   Footer
+===================== */
+footer {
+    background-color: #003366;
+    color: #ffffff;
+    text-align: center;
+    padding: 10px;
+}
+
+/* =====================
+   Skip to main content
+===================== */
+.skip-link {
+    position: absolute;
+    left: -999px;
+}
+
+.skip-link:focus {
+    left: 10px;
+    top: 10px;
+    background-color: #000000;
+    color: #ffffff;
+    padding: 8px;
+    text-decoration: none;
+}
+
+/* =====================
+   Commented out li styling (REQUI
